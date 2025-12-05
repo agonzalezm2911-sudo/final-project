@@ -1,0 +1,516 @@
+/* ========== VARIABLES & RESET ========== */
+:root {
+  --bg-main: #f5f5f5;
+  --text-main: #111;
+  --text-muted: #757575;
+
+  --border-soft: #e0e0e0;
+  --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.22);
+
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --max-width: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Inter", sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+  /* transición para cuando cambiemos el color desde JS */
+  transition: background-color 0.8s ease-out;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ========== HERO ========== */
+
+.hero {
+  position: relative;
+  min-height: 80vh;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content:  center;
+  padding-bottom: 3rem;
+  overflow: hidden;
+}
+
+.hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.55);
+  z-index: -2;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.2), transparent),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.85));
+  z-index: -1;
+}
+
+/* NAV */
+
+.hero-nav {
+  padding-top: 1.4rem;
+}
+
+.hero-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand {
+  font-size: 0.78rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.hero-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.hero-nav__links a {
+  text-decoration: none;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: rgba(255, 255, 255, 0.78);
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 160ms ease-out;
+}
+
+.hero-nav__links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  border-radius: 999px;
+  background: #fff;
+  transition: width 200ms ease-out;
+}
+
+.hero-nav__links a:hover {
+  color: #fff;
+}
+
+.hero-nav__links a:hover::after {
+  width: 100%;
+}
+
+.hero-nav__cta {
+  text-decoration: none;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  color: #111;
+  background: #fff;
+  transition:
+    background 160ms ease-out,
+    color 160ms ease-out,
+    transform 160ms ease-out,
+    box-shadow 160ms ease-out;
+}
+
+/* BOTÓN HAMBURGER (INICIALMENTE OCULTO) */
+.hero-nav__toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.hero-nav__toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 999px;
+  background: #fff;
+  + span {
+    margin-top: 4px;
+  }
+}
+
+.hero-nav__cta:hover {
+  background: #f1f1f1;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* CONTENIDO HERO */
+
+.hero__content {
+  padding-top: 6rem;
+}
+
+.hero__content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.hero__eyebrow {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.8rem;
+}
+
+.hero__title {
+  font-size: clamp(2.6rem, 4.5vw, 3.6rem);
+  line-height: 1.05;
+  max-width: 58rem;
+  margin-bottom: 1rem;
+}
+
+.hero__lede {
+  max-width: 30rem;
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.hero__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.2rem;
+  margin-top: 2.4rem;
+}
+
+.stat__number {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.stat__label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  opacity: 0.85;
+}
+
+/* ========== WAVE ========== */
+
+.wave-separator {
+  margin-top: -60px;   /* sube la ola */
+  z-index: 2;
+  position: relative;
+}
+
+.wave-separator svg {
+  display: block;
+  width: 100%;
+  height: 160px;       /* más alta para cubrir */
+}
+
+.hero {
+  margin-bottom: -99px;  /* empuja el hero hacia la wave */
+}
+
+
+.wave-separator path {
+  fill: #1A1A1A;
+}
+
+/* ========== GALLERY (NICOLAI STYLE) ========== */
+
+.gallery {
+  background: #2e4d71;           /* color inicial, luego lo cambia GSAP */
+  color: #fff;
+  padding: 7rem 0 6rem;
+  transition: background-color 0.8s ease-out;
+}
+
+.gallery__inner {
+  display: flex;
+  gap: 4rem;
+  align-items: stretch;
+}
+
+/* Columna izquierda: proyectos */
+.gallery__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cada proyecto ocupa casi toda la altura de la ventana */
+.gallery-item {
+  min-height: 80vh;              /* CLAVE: uno por vez */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0.3;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* separación entre proyectos dentro del scroll pinned */
+.gallery-item + .gallery-item {
+  margin-top: 12vh;
+}
+
+.gallery-item.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery-item__tag {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  opacity: 0.8;
+  margin-bottom: 0.8rem;
+}
+
+.gallery-item__title {
+  font-size: 2.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.gallery-item__text {
+  font-size: 1rem;
+  max-width: 28rem;
+  opacity: 0.95;
+}
+
+.gallery-item__figure {
+  display: none;          /* por defecto oculto: en desktop no se ve */
+  margin-top: 1.8rem;
+}
+
+.gallery-item__img {
+  width: 100%;
+  display: block;
+  border-radius: 24px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+}
+
+
+/* COLUMNA DERECHA – imagen sticky */
+
+.gallery__media {
+  flex: 1;
+  position: relative;
+}
+
+.gallery__photo-frame {
+  position: sticky;
+  top: 5.5rem;
+  height: 420px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  background: #000;
+}
+
+/* imágenes apiladas (GSAP usa clip-path para el cambio) */
+.gallery__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1;                    /* las manejamos con clip-path */
+  transform: translateY(0);
+  transition: opacity 0.7s ease, transform 0.9s ease;
+}
+
+/* clase opcional si querés usarla con otras animaciones */
+.gallery__photo.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========== FOOTER ========== */
+
+.site-footer {
+  background: #111;
+  color: #f1f1f1;
+  padding: 1.8rem 0 2.2rem;
+}
+
+.site-footer__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.6rem;
+  font-size: 0.78rem;
+  opacity: 0.88;
+}
+
+.gallery__media {
+  flex: 1.3;
+}
+
+.gallery__photo-frame {
+  height: 600px;
+  border-radius: 32px;
+  top: 3rem;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+  position: sticky;
+  top: 7rem;   /* antes 4rem */
+  overflow: hidden;
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 900px) {
+  .hero-nav {
+    position: relative;
+    z-index: 20;
+  }
+
+  .hero-nav__inner {
+    justify-content: space-between;
+  }
+
+  .hero-nav__toggle {
+    display: block;
+  }
+
+  .hero-nav__links {
+    position: absolute;
+    right: 1.5rem;
+    top: 3.2rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    background: rgba(0, 0, 0, 0.92);
+    padding: 1rem 1.25rem;
+    border-radius: 18px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-6px);
+    transition:
+      opacity 0.2s ease-out,
+      transform 0.2s ease-out;
+  }
+
+  .hero-nav__links.is-open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .gallery__inner {
+    flex-direction: column;
+  }
+
+  .gallery-item {
+    min-height: auto;
+    margin-top: 3rem;
+  }
+
+  .gallery__photo-frame {
+    position: relative;
+    top: 0;
+    margin-top: 2rem;
+    height: 320px;
+  }
+}
+
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: 90vh;
+    justify-content: flex-start;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+    max-width: 20rem;
+  }
+
+  .hero__stats {
+    gap: 1.6rem;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .site-footer__inner {
+    flex-direction: column;
+  }
+
+  .gallery {
+    padding: 4rem 0 4rem;
+  }
+
+  .gallery-item__title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 665px) {
+  /* layout de la galería en teléfono */
+  .gallery__inner {
+    flex-direction: column;
+  }
+
+  /* ocultamos la columna sticky SOLO en teléfono */
+  .gallery__media {
+    display: none;
+  }
+
+  /* mostramos la imagen interna debajo del texto */
+  .gallery-item__figure {
+    display: block;
+  }
+
+  .gallery {
+    padding: 4rem 0 4rem;
+  }
+
+  .gallery-item__title {
+    font-size: 1.8rem;
+  }
+}
+

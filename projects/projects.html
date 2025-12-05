@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title data-i18n="projects_page_title">Projects – Luciano González Arquitecto</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="../img/logosearch.jpg" />
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <div class="brand" data-i18n="brand">Luciano González • SECTOR8 arquitectura</div>
+        <nav class="nav">
+          <a href="../index.html" class="nav__link" data-i18n="nav_home">Home</a>
+          <a href="../aboutme/about.html" class="nav__link" data-i18n="nav_about">About Me</a>
+          <a href="projects.html" class="nav__link nav__link--active" data-i18n="nav_projects">Projects</a>
+          <a href="../contact/contact.html" class="nav__link" data-i18n="nav_contact">Contact</a>
+                    <a href="../reflection/reflection.html" class="nav__link" data-i18n="nav_reflection">Reflection</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- HERO -->
+      <section class="hero hero--projects">
+        <p class="hero__eyebrow" data-i18n="projects_eyebrow">Proyectos seleccionados</p>
+        <h1 class="hero__title" data-i18n="projects_title">
+          Viviendas, locales y reformas pensadas para usarse todos los días.
+        </h1>
+        <p class="hero__subtitle hero__subtitle--left" data-i18n="projects_subtitle">
+          Una selección acotada de trabajos recientes: casas, PH, edificios y locales comerciales.
+          Cada proyecto resume la forma de trabajar del estudio: luz natural, proporciones claras
+          y materiales durables.
+        </p>
+
+        <!-- MOSAICO (las tarjetas abren el overlay) -->
+        <div class="projects-mosaic">
+          <!-- 1 · Terraza + Quincho Atelier -->
+          <button
+            class="project-tile project-tile--tall reveal"
+            style="--delay: 0s;"
+            data-target="#detail-terraza-atelier"
+          >
+            <div class="project-tile__thumb">
+              <img src="img/terraza.jpg" alt="Terraza + Quincho Atelier" />
+            </div>
+            <div class="project-tile__content">
+              <span class="project-tile__label" data-i18n="tile1_label">Terraza + Quincho Atelier</span>
+              <span class="project-tile__meta" data-i18n="tile1_meta">Quincho · Atelier · Terraza</span>
+            </div>
+          </button>
+
+          <!-- 2 · Café Boutique -->
+          <button
+            class="project-tile project-tile--wide-top reveal"
+            style="--delay: 0.05s;"
+            data-target="#detail-cafe-boutique"
+          >
+            <div class="project-tile__thumb">
+              <img src="img/cafeteria.jpg" alt="Café Boutique" />
+            </div>
+            <div class="project-tile__content">
+              <span class="project-tile__label" data-i18n="tile2_label">Café Boutique</span>
+              <span class="project-tile__meta" data-i18n="tile2_meta">Interior comercial</span>
+            </div>
+          </button>
+
+          <!-- 3 · Casa Contemporánea -->
+          <button
+            class="project-tile project-tile--wide-bottom reveal"
+            style="--delay: 0.1s;"
+            data-target="#detail-casa-contemporanea"
+          >
+            <div class="project-tile__thumb">
+              <img src="img/casa.jpg" alt="Casa Contemporánea" />
+            </div>
+            <div class="project-tile__content">
+              <span class="project-tile__label" data-i18n="tile3_label">Casa Contemporánea</span>
+              <span class="project-tile__meta" data-i18n="tile3_meta">Vivienda unifamiliar</span>
+            </div>
+          </button>
+
+          <!-- 4 · Edificio Residencial -->
+          <button
+            class="project-tile project-tile--square-top reveal"
+            style="--delay: 0.15s;"
+            data-target="#detail-edificio-residencial"
+          >
+            <div class="project-tile__thumb">
+              <img src="img/edificio.jpg" alt="Edificio Residencial" />
+            </div>
+            <div class="project-tile__content">
+              <span class="project-tile__label" data-i18n="tile4_label">Edificio Residencial</span>
+              <span class="project-tile__meta" data-i18n="tile4_meta">Vivienda en altura</span>
+            </div>
+          </button>
+
+          <!-- 5 · Terraza Urbana -->
+          <button
+            class="project-tile project-tile--square-mid reveal"
+            style="--delay: 0.2s;"
+            data-target="#detail-terraza-urbana"
+          >
+            <div class="project-tile__thumb">
+              <img src="img/terrazaurbana.jpg" alt="Terraza Urbana" />
+            </div>
+            <div class="project-tile__content">
+              <span class="project-tile__label" data-i18n="tile5_label">Terraza Urbana</span>
+              <span class="project-tile__meta" data-i18n="tile5_meta">Quincho · Terraza</span>
+            </div>
+          </button>
+
+          <!-- 6 · Casa de fin de semana -->
+          <button
+            class="project-tile project-tile--square-bottom reveal"
+            style="--delay: 0.25s;"
+            data-target="#detail-casa-finsemana"
+          >
+            <div class="project-tile__thumb">
+              <img src="img/casafindesemana.jpg" alt="Casa de fin de semana" />
+            </div>
+            <div class="project-tile__content">
+              <span class="project-tile__label" data-i18n="tile6_label">Casa de fin de semana</span>
+              <span class="project-tile__meta" data-i18n="tile6_meta">Vivienda unifamiliar</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- SECCIÓN DIBUJOS PERSONALES -->
+        <section class="drawings">
+          <h2 class="drawings__title" data-i18n="drawings_title">Dibujos & bocetos personales</h2>
+          <p class="drawings__subtitle" data-i18n="drawings_subtitle">
+            Ilustraciones realizadas en el tiempo libre, donde explora luz, sombra y composición
+            como parte del proceso creativo del estudio.
+          </p>
+
+          <div class="drawings__row">
+            <!-- Dibujo 01 -->
+            <button
+              class="project-tile drawings-tile reveal"
+              style="--delay: 0.3s;"
+              data-target="#detail-dibujo-1"
+            >
+              <div class="project-tile__thumb">
+                <img src="img/dibujo.jpg" alt="Dibujo 01 – lápiz sobre papel" />
+              </div>
+              <div class="project-tile__content">
+                <span class="project-tile__label" data-i18n="draw1_label">Dibujo 01</span>
+                <span class="project-tile__meta" data-i18n="draw1_meta">Lápiz sobre papel</span>
+              </div>
+            </button>
+
+            <!-- Dibujo 02 -->
+            <button
+              class="project-tile drawings-tile reveal"
+              style="--delay: 0.35s;"
+              data-target="#detail-dibujo-2"
+            >
+              <div class="project-tile__thumb">
+                <img src="img/dibujo1.jpg" alt="Dibujo 02 – lápiz sobre papel" />
+              </div>
+              <div class="project-tile__content">
+                <span class="project-tile__label" data-i18n="draw2_label">Dibujo 02</span>
+                <span class="project-tile__meta" data-i18n="draw2_meta">Luz y sombra</span>
+              </div>
+            </button>
+
+            <!-- Dibujo 03 -->
+            <button
+              class="project-tile drawings-tile reveal"
+              style="--delay: 0.4s;"
+              data-target="#detail-dibujo-3"
+            >
+              <div class="project-tile__thumb">
+                <img src="img/dibujo2.jpg" alt="Dibujo 03 – lápiz sobre papel" />
+              </div>
+              <div class="project-tile__content">
+                <span class="project-tile__label" data-i18n="draw3_label">Dibujo 03</span>
+                <span class="project-tile__meta" data-i18n="draw3_meta">Estudio de figura</span>
+              </div>
+            </button>
+
+            <!-- Dibujo 04 -->
+            <button
+              class="project-tile drawings-tile reveal"
+              style="--delay: 0.45s;"
+              data-target="#detail-dibujo-4"
+            >
+              <div class="project-tile__thumb">
+                <img src="img/dibujo3.jpg" alt="Dibujo 04 – lápiz sobre papel" />
+              </div>
+              <div class="project-tile__content">
+                <span class="project-tile__label" data-i18n="draw4_label">Dibujo 04</span>
+                <span class="project-tile__meta" data-i18n="draw4_meta">Líneas & trazos</span>
+              </div>
+            </button>
+
+            <!-- Dibujo 05 -->
+            <button
+              class="project-tile drawings-tile reveal"
+              style="--delay: 0.5s;"
+              data-target="#detail-dibujo-5"
+            >
+              <div class="project-tile__thumb">
+                <img src="img/dibujo4.jpg" alt="Dibujo 05 – lápiz sobre papel" />
+              </div>
+              <div class="project-tile__content">
+                <span class="project-tile__label" data-i18n="draw5_label">Dibujo 05</span>
+                <span class="project-tile__meta" data-i18n="draw5_meta">Serie personal</span>
+              </div>
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- OVERLAY DE DETALLE PARA TODOS LOS PROYECTOS -->
+    <div class="project-overlay" id="projectOverlay" aria-hidden="true">
+      <div class="project-overlay__backdrop" data-close-overlay></div>
+
+      <section class="project-detail">
+        <button class="project-overlay__close" type="button" data-close-overlay>
+          ✕
+        </button>
+
+        <!-- 1 · Terraza + Quincho Atelier -->
+        <article id="detail-terraza-atelier" class="project-detail__card is-active">
+          <div class="project-detail__media">
+            <div class="project-gallery" data-gallery>
+              <button
+                class="project-gallery__nav project-gallery__nav--prev"
+                type="button"
+                data-gallery-prev
+              >
+                ‹
+              </button>
+              <div class="project-gallery__frame">
+                <img
+                  src="img/terraza.jpg"
+                  alt="Terraza urbana – vista general"
+                  data-gallery-item
+                  class="is-active"
+                />
+                <img
+                  src="img/terraza1.jpg"
+                  alt="Terraza urbana – detalle 1"
+                  data-gallery-item
+                />
+                <img
+                  src="img/terraza2.jpg"
+                  alt="Terraza urbana – detalle 2"
+                  data-gallery-item
+                />
+              </div>
+              <button
+                class="project-gallery__nav project-gallery__nav--next"
+                type="button"
+                data-gallery-next
+              >
+                ›
+              </button>
+            </div>
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="project1_eyebrow">
+              Terraza + Quincho Atelier · Renovación y diseño integral
+            </p>
+            <h2 class="project-detail__title" data-i18n="project1_title">Terraza + Quincho Atelier</h2>
+
+            <p class="project-detail__text" data-i18n="project1_p1">
+              Transformación integral de una azotea en desuso en un espacio multifuncional pensado
+              para reuniones, trabajo y ocio. El proyecto combina estructura liviana de acero,
+              carpinterías negras y pérgola filtrada para lograr un ambiente luminoso, cálido y
+              contemporáneo.
+            </p>
+
+            <h3 data-i18n="project1_h3">Concepto</h3>
+            <p class="project-detail__text" data-i18n="project1_p2">
+              La propuesta se organiza alrededor de tres ideas principales: transparencia y
+              conexión, naturaleza contenida y ligereza estructural.
+            </p>
+
+            <h4 data-i18n="project1_h4a">Transparencia y conexión</h4>
+            <p class="project-detail__text" data-i18n="project1_p3">
+              El volumen vidriado funciona como transición suave entre el interior y la terraza. El
+              cerramiento de hierro negro y vidrio genera continuidad visual, realza la entrada de
+              luz y permite que el paisaje urbano forme parte del espacio.
+            </p>
+
+            <h4 data-i18n="project1_h4b">Naturaleza contenida</h4>
+            <p class="project-detail__text" data-i18n="project1_p4">
+              Planteros perimetrales con enredaderas sobre mallas metálicas crean un filtro verde
+              que aporta privacidad y sombra sin bloquear la ventilación ni la luz natural.
+            </p>
+
+            <h4 data-i18n="project1_h4c">Ligereza estructural</h4>
+            <p class="project-detail__text" data-i18n="project1_p5">
+              La pérgola metálica con listones de madera aporta calidez y ritmo visual, regulando el
+              asoleamiento y generando identidad sin sobrecargar la estructura existente.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_type">Tipo</dt>
+                <dd data-i18n="project1_type">Terraza + quincho</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_location">Ubicación</dt>
+                <dd data-i18n="project1_location">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_area">Superficie</dt>
+                <dd data-i18n="project1_area">— m²</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 2 · Café Boutique -->
+        <article id="detail-cafe-boutique" class="project-detail__card">
+          <div class="project-detail__media">
+            <div class="project-gallery" data-gallery>
+              <button
+                class="project-gallery__nav project-gallery__nav--prev"
+                type="button"
+                data-gallery-prev
+              >
+                ‹
+              </button>
+              <div class="project-gallery__frame">
+                <img
+                  src="img/cafeteria.jpg"
+                  alt="Café boutique"
+                  data-gallery-item
+                  class="is-active"
+                />
+                <img
+                  src="img/cafeteria1.jpg"
+                  alt="Interior café 1"
+                  data-gallery-item
+                />
+                <img
+                  src="img/cafeteria2.jpg"
+                  alt="Interior café 2"
+                  data-gallery-item
+                />
+              </div>
+              <button
+                class="project-gallery__nav project-gallery__nav--next"
+                type="button"
+                data-gallery-next
+              >
+                ›
+              </button>
+            </div>
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="project2_eyebrow">
+              Café Boutique · Diseño interior &amp; identidad espacial
+            </p>
+            <h2 class="project-detail__title" data-i18n="project2_title">Café Boutique</h2>
+
+            <p class="project-detail__text" data-i18n="project2_p1">
+              Diseño integral de un café boutique que combina estética contemporánea, calidez
+              material y eficiencia operativa. El objetivo fue crear un ambiente luminoso, ordenado
+              y acogedor que enmarque la experiencia gastronómica y facilite el funcionamiento
+              diario del local.
+            </p>
+
+            <h3 data-i18n="project2_h3">Concepto</h3>
+            <p class="project-detail__text" data-i18n="project2_p2">
+              El interior se estructura a partir de una paleta que equilibra lo industrial y lo
+              hogareño: madera natural, ladrillo visto y hierro negro definen un lenguaje continuo
+              entre salón, barra y exterior.
+            </p>
+            <p class="project-detail__text" data-i18n="project2_p3">
+              La distribución del mobiliario, la iluminación técnica y la barra gastronómica se
+              diseñan para optimizar recorridos, tiempos de servicio y visuales desde el acceso,
+              reforzando la identidad del lugar a través de la gráfica y el equipamiento.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_type">Tipo</dt>
+                <dd data-i18n="project2_type">Café boutique</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_program">Programa</dt>
+                <dd data-i18n="project2_program">Salón · Barra · Exterior</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_status">Estado</dt>
+                <dd data-i18n="project2_status">Obra / Proyecto</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 3 · Casa Contemporánea -->
+        <article id="detail-casa-contemporanea" class="project-detail__card">
+          <div class="project-detail__media">
+            <div class="project-gallery" data-gallery>
+              <button
+                class="project-gallery__nav project-gallery__nav--prev"
+                type="button"
+                data-gallery-prev
+              >
+                ‹
+              </button>
+              <div class="project-gallery__frame">
+                <img
+                  src="img/casa.jpg"
+                  alt="Casa contemporánea"
+                  data-gallery-item
+                  class="is-active"
+                />
+                <img
+                  src="img/casa1.jpg"
+                  alt="Casa contemporánea frente"
+                  data-gallery-item
+                />
+                <img
+                  src="img/casa2.jpg"
+                  alt="Casa contemporánea jardín"
+                  data-gallery-item
+                />
+              </div>
+              <button
+                class="project-gallery__nav project-gallery__nav--next"
+                type="button"
+                data-gallery-next
+              >
+                ›
+              </button>
+            </div>
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="project3_eyebrow">
+              Casa Contemporánea · Línea pura &amp; calidez material
+            </p>
+            <h2 class="project-detail__title" data-i18n="project3_title">Casa Contemporánea</h2>
+
+            <p class="project-detail__text" data-i18n="project3_p1">
+              Vivienda unifamiliar de líneas puras y volúmenes contundentes, donde grandes paños
+              vidriados conviven con un interior cálido en madera. El proyecto busca equilibrar una
+              imagen exterior sobria con una atmósfera interior amable y funcional.
+            </p>
+
+            <h3 data-i18n="project3_h3">Concepto</h3>
+            <p class="project-detail__text" data-i18n="project3_p2">
+              La composición parte de volúmenes simples y proporciones claras que ordenan el
+              conjunto y generan un perfil contemporáneo. Los ventanales enmarcan el paisaje y
+              conectan los espacios sociales con el exterior, mientras que la combinación de hormigón,
+              madera y vidrio construye una paleta que transmite solidez y calidez al mismo tiempo.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_type">Tipo</dt>
+                <dd data-i18n="project3_type">Vivienda unifamiliar</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_area">Superficie</dt>
+                <dd data-i18n="project3_area">— m²</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_status">Estado</dt>
+                <dd data-i18n="project3_status">Proyecto / Obra</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 4 · Edificio Residencial -->
+        <article id="detail-edificio-residencial" class="project-detail__card">
+          <div class="project-detail__media">
+            <div class="project-gallery" data-gallery>
+              <button
+                class="project-gallery__nav project-gallery__nav--prev"
+                type="button"
+                data-gallery-prev
+              >
+                ‹
+              </button>
+              <div class="project-gallery__frame">
+                <img
+                  src="img/edificio.jpg"
+                  alt="Edificio residencial"
+                  data-gallery-item
+                  class="is-active"
+                />
+                <img
+                  src="img/edificio1.jpg"
+                  alt="Edificio residencial 1"
+                  data-gallery-item
+                />
+                <img
+                  src="img/edificio2.jpg"
+                  alt="Edificio residencial 2"
+                  data-gallery-item
+                />
+              </div>
+              <button
+                class="project-gallery__nav project-gallery__nav--next"
+                type="button"
+                data-gallery-next
+              >
+                ›
+              </button>
+            </div>
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="project4_eyebrow">
+              Edificio Residencial · Naturaleza, hormigón &amp; terrazas vivas
+            </p>
+            <h2 class="project-detail__title" data-i18n="project4_title">Edificio Residencial</h2>
+
+            <p class="project-detail__text" data-i18n="project4_p1">
+              Edificio de vivienda colectiva que combina hormigón visto, balcones ajardinados y
+              carpinterías transparentes. La propuesta genera un conjunto robusto pero amable, con
+              fuerte presencia urbana e integración directa con la vegetación.
+            </p>
+
+            <h3 data-i18n="project4_h3">Concepto</h3>
+            <p class="project-detail__text" data-i18n="project4_p2">
+              Los balcones verdes funcionan como extensión exterior de cada unidad, aportando sombra,
+              privacidad y un microclima natural. El uso honesto del hormigón visto y las
+              carpinterías negras define una identidad clara y durable, mientras que la vegetación
+              suaviza su presencia sobre la calle.
+            </p>
+            <p class="project-detail__text" data-i18n="project4_p3">
+              La modulación en bandas horizontales ordena el edificio, otorga ritmo visual y mejora
+              la relación escala–peatón, generando un frente urbano activo y legible.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_type">Tipo</dt>
+                <dd data-i18n="project4_type">Vivienda colectiva</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_location">Ubicación</dt>
+                <dd data-i18n="project4_location">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_status">Estado</dt>
+                <dd data-i18n="project4_status">Proyecto</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 5 · Terraza Urbana -->
+        <article id="detail-terraza-urbana" class="project-detail__card">
+          <div class="project-detail__media">
+            <div class="project-gallery" data-gallery>
+              <button
+                class="project-gallery__nav project-gallery__nav--prev"
+                type="button"
+                data-gallery-prev
+              >
+                ‹
+              </button>
+              <div class="project-gallery__frame">
+                <img src="img/terrazaurbana.jpg" alt="Terraza" data-gallery-item class="is-active" />
+                <img
+                  src="img/terrazaurbana1.jpg"
+                  alt="Terraza urbana"
+                  data-gallery-item
+                />
+                <img
+                  src="img/terrazaurbana2.jpg"
+                  alt="Terraza urbana detalle"
+                  data-gallery-item
+                />
+              </div>
+              <button
+                class="project-gallery__nav project-gallery__nav--next"
+                type="button"
+                data-gallery-next
+              >
+                ›
+              </button>
+            </div>
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="project5_eyebrow">
+              Terraza Urbana · Quincho liviano &amp; espacio exterior integrado
+            </p>
+            <h2 class="project-detail__title" data-i18n="project5_title">Terraza Urbana</h2>
+
+            <p class="project-detail__text" data-i18n="project5_p1">
+              Transformación de una terraza en desuso en un espacio social luminoso, verde y
+              contemporáneo. El proyecto incorpora un quincho vidriado, pérgola liviana y borde
+              vegetal para crear un ámbito cálido, funcional y abierto a la ciudad.
+            </p>
+
+            <h3 data-i18n="project5_h3">Concepto</h3>
+            <p class="project-detail__text" data-i18n="project5_p2">
+              El nuevo quincho funciona como núcleo del proyecto, articulando interior y exterior a
+              través de carpinterías transparentes que amplifican la sensación de amplitud. La
+              vegetación perimetral aporta privacidad, regula la luz y convierte la terraza en un
+              pequeño oasis urbano.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_type">Tipo</dt>
+                <dd data-i18n="project5_type">Terraza · Quincho</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_area">Superficie</dt>
+                <dd data-i18n="project5_area">— m²</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_status">Estado</dt>
+                <dd data-i18n="project5_status">Proyecto / Obra</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 6 · Casa de fin de semana -->
+        <article id="detail-casa-finsemana" class="project-detail__card">
+          <div class="project-detail__media">
+            <div class="project-gallery" data-gallery>
+              <button
+                class="project-gallery__nav project-gallery__nav--prev"
+                type="button"
+                data-gallery-prev
+              >
+                ‹
+              </button>
+              <div class="project-gallery__frame">
+                <img
+                  src="img/casafindesemana.jpg"
+                  alt="Casa de fin de semana"
+                  data-gallery-item
+                  class="is-active"
+                />
+                <img
+                  src="img/casafindesemana1.jpg"
+                  alt="Casa de fin de semana 1"
+                  data-gallery-item
+                />
+                <img
+                  src="img/casafindesemana2.jpg"
+                  alt="Casa de fin de semana 2"
+                  data-gallery-item
+                />
+              </div>
+              <button
+                class="project-gallery__nav project-gallery__nav--next"
+                type="button"
+                data-gallery-next
+              >
+                ›
+              </button>
+            </div>
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="project6_eyebrow">
+              Casa de fin de semana · Vivienda unifamiliar + galería
+            </p>
+            <h2 class="project-detail__title" data-i18n="project6_title">Casa de fin de semana</h2>
+
+            <p class="project-detail__text" data-i18n="project6_p1">
+              Vivienda pensada para escapadas y reuniones familiares, organizada en una sola planta
+              que se abre completamente hacia el jardín. El estar–comedor se prolonga en una galería
+              semicubierta con parrillero, corazón social de la casa.
+            </p>
+
+            <h3 data-i18n="project6_h3">Concepto</h3>
+            <p class="project-detail__text" data-i18n="project6_p2">
+              La casa se proyecta como un refugio relajado, donde la transición entre interior y
+              exterior es fluida y cotidiana. Las circulaciones son mínimas y se priorizan las vistas
+              al verde, el asoleamiento y el uso extendido de la galería como espacio de encuentro.
+              Materiales durables y de bajo mantenimiento aseguran buen comportamiento en el tiempo.
+            </p>
+
+            <ul>
+              <li data-i18n="project6_li1">
+                <strong>Ubicación:</strong> Alrededores de Rosario, Santa Fe
+              </li>
+              <li data-i18n="project6_li2">
+                <strong>Programa:</strong> Vivienda unifamiliar + galería y quincho
+              </li>
+              <li data-i18n="project6_li3">
+                <strong>Estado:</strong> Obra finalizada
+              </li>
+            </ul>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_type">Tipo</dt>
+                <dd data-i18n="project6_type">Vivienda unifamiliar</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_area">Superficie</dt>
+                <dd data-i18n="project6_area">— m²</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_bedrooms">Dormitorios</dt>
+                <dd data-i18n="project6_bedrooms">—</dd>
+              </div>
+            </dl>
+
+            <div class="project-files">
+              <h4 data-i18n="project6_files_title">Planos del proyecto</h4>
+              <p data-i18n="project6_files_text">
+                Más detalles constructivos y de fachada pueden verse en los siguientes documentos:
+              </p>
+              <div class="project-files__links">
+                <a href="Cortes.pdf" target="_blank" class="project-file" data-i18n="project6_files_link1">
+                  Ver cortes en PDF
+                </a>
+                <a
+                  href="Vistas.pdf"
+                  target="_blank"
+                  class="project-file project-file--secondary"
+                  data-i18n="project6_files_link2"
+                >
+                  Ver vistas en PDF
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DIBUJOS PERSONALES -->
+
+        <!-- Dibujo 01 -->
+        <article id="detail-dibujo-1" class="project-detail__card">
+          <div class="project-detail__media">
+            <img
+              src="img/dibujo.jpg"
+              alt="Dibujo 01 – estudio de luz y sombra"
+              class="project-detail__single"
+            />
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="draw1_eyebrow">Dibujo · Serie personal</p>
+            <h2 class="project-detail__title" data-i18n="draw1_title">Dibujo 01</h2>
+
+            <p class="project-detail__text" data-i18n="draw1_text">
+              Boceto a lápiz realizado como ejercicio de observación y estudio de luz y sombra.
+              Parte de una serie de dibujos personales que acompañan el proceso proyectual del
+              estudio.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_technique">Técnica</dt>
+                <dd data-i18n="draw1_technique">Lápiz sobre papel</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_format">Formato</dt>
+                <dd data-i18n="draw1_format">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_year">Año</dt>
+                <dd data-i18n="draw1_year">—</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Dibujo 02 -->
+        <article id="detail-dibujo-2" class="project-detail__card">
+          <div class="project-detail__media">
+            <img
+              src="img/dibujo1.jpg"
+              alt="Dibujo 02 – estudio de luz"
+              class="project-detail__single"
+            />
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="draw2_eyebrow">Dibujo · Serie personal</p>
+            <h2 class="project-detail__title" data-i18n="draw2_title">Dibujo 02</h2>
+
+            <p class="project-detail__text" data-i18n="draw2_text">
+              Estudio de volumen y profundidad a través del claroscuro. La pieza explora cómo
+              pequeñas variaciones en el trazo modifican la lectura espacial.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_technique">Técnica</dt>
+                <dd data-i18n="draw2_technique">Lápiz sobre papel</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_format">Formato</dt>
+                <dd data-i18n="draw2_format">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_year">Año</dt>
+                <dd data-i18n="draw2_year">—</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Dibujo 03 -->
+        <article id="detail-dibujo-3" class="project-detail__card">
+          <div class="project-detail__media">
+            <img
+              src="img/dibujo2.jpg"
+              alt="Dibujo 03 – estudio de figura"
+              class="project-detail__single"
+            />
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="draw3_eyebrow">Dibujo · Serie personal</p>
+            <h2 class="project-detail__title" data-i18n="draw3_title">Dibujo 03</h2>
+
+            <p class="project-detail__text" data-i18n="draw3_text">
+              Boceto centrado en la figura y la proporción, trabajado con líneas sueltas y
+              superposiciones como recurso expresivo.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_technique">Técnica</dt>
+                <dd data-i18n="draw3_technique">Lápiz sobre papel</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_format">Formato</dt>
+                <dd data-i18n="draw3_format">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_year">Año</dt>
+                <dd data-i18n="draw3_year">—</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Dibujo 04 -->
+        <article id="detail-dibujo-4" class="project-detail__card">
+          <div class="project-detail__media">
+            <img
+              src="img/dibujo3.jpg"
+              alt="Dibujo 04 – líneas y trazos"
+              class="project-detail__single"
+            />
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="draw4_eyebrow">Dibujo · Serie personal</p>
+            <h2 class="project-detail__title" data-i18n="draw4_title">Dibujo 04</h2>
+
+            <p class="project-detail__text" data-i18n="draw4_text">
+              Exploración de ritmo y movimiento a través de líneas sucesivas. El dibujo funciona
+              como ejercicio de soltura y gesto.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_technique">Técnica</dt>
+                <dd data-i18n="draw4_technique">Lápiz sobre papel</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_format">Formato</dt>
+                <dd data-i18n="draw4_format">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_year">Año</dt>
+                <dd data-i18n="draw4_year">—</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Dibujo 05 -->
+        <article id="detail-dibujo-5" class="project-detail__card">
+          <div class="project-detail__media">
+            <img
+              src="img/dibujo4.jpg"
+              alt="Dibujo 05 – serie personal"
+              class="project-detail__single"
+            />
+          </div>
+
+          <div class="project-detail__info">
+            <p class="project-detail__eyebrow" data-i18n="draw5_eyebrow">Dibujo · Serie personal</p>
+            <h2 class="project-detail__title" data-i18n="draw5_title">Dibujo 05</h2>
+
+            <p class="project-detail__text" data-i18n="draw5_text">
+              Pieza que cierra la serie como registro libre de ideas, trazos y atmósferas que luego
+              se traducen en decisiones proyectuales.
+            </p>
+
+            <dl class="project-detail__data">
+              <div>
+                <dt data-i18n="detail_label_technique">Técnica</dt>
+                <dd data-i18n="draw5_technique">Lápiz sobre papel</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_format">Formato</dt>
+                <dd data-i18n="draw5_format">—</dd>
+              </div>
+              <div>
+                <dt data-i18n="detail_label_year">Año</dt>
+                <dd data-i18n="draw5_year">—</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span data-i18n="footer_rights">© 2025 Luciano González Arquitecto.</span>
+        <span data-i18n="footer_dev">Portafolio creado por Luciano Andrés González.</span>
+      </div>
+    </footer>
+
+    <!-- i18n + SCROLL REVEAL + OVERLAY + GALERÍA -->
+    <script>
+      const translations = {
+        es: {
+          projects_page_title: "Projects – Luciano González Arquitecto",
+          brand: "Luciano González • SECTOR8 arquitectura",
+
+          nav_home: "Home",
+          nav_about: "About Me",
+          nav_projects: "Projects",
+          nav_contact: "Contact",
+
+          projects_eyebrow: "Proyectos seleccionados",
+          projects_title: "Viviendas, locales y reformas pensadas para usarse todos los días.",
+          projects_subtitle:
+            "Una selección acotada de trabajos recientes: casas, PH, edificios y locales comerciales. Cada proyecto resume la forma de trabajar del estudio: luz natural, proporciones claras y materiales durables.",
+
+          tile1_label: "Terraza + Quincho Atelier",
+          tile1_meta: "Quincho · Atelier · Terraza",
+          tile2_label: "Café Boutique",
+          tile2_meta: "Interior comercial",
+          tile3_label: "Casa Contemporánea",
+          tile3_meta: "Vivienda unifamiliar",
+          tile4_label: "Edificio Residencial",
+          tile4_meta: "Vivienda en altura",
+          tile5_label: "Terraza Urbana",
+          tile5_meta: "Quincho · Terraza",
+          tile6_label: "Casa de fin de semana",
+          tile6_meta: "Vivienda unifamiliar",
+
+          drawings_title: "Dibujos & bocetos personales",
+          drawings_subtitle:
+            "Ilustraciones realizadas en el tiempo libre, donde explora luz, sombra y composición como parte del proceso creativo del estudio.",
+
+          draw1_label: "Dibujo 01",
+          draw1_meta: "Lápiz sobre papel",
+          draw2_label: "Dibujo 02",
+          draw2_meta: "Luz y sombra",
+          draw3_label: "Dibujo 03",
+          draw3_meta: "Estudio de figura",
+          draw4_label: "Dibujo 04",
+          draw4_meta: "Líneas & trazos",
+          draw5_label: "Dibujo 05",
+          draw5_meta: "Serie personal",
+
+          // Labels generales
+          detail_label_type: "Tipo",
+          detail_label_location: "Ubicación",
+          detail_label_area: "Superficie",
+          detail_label_program: "Programa",
+          detail_label_status: "Estado",
+          detail_label_bedrooms: "Dormitorios",
+          detail_label_technique: "Técnica",
+          detail_label_format: "Formato",
+          detail_label_year: "Año",
+
+          // Proyecto 1
+          project1_eyebrow: "Terraza + Quincho Atelier · Renovación y diseño integral",
+          project1_title: "Terraza + Quincho Atelier",
+          project1_p1:
+            "Transformación integral de una azotea en desuso en un espacio multifuncional pensado para reuniones, trabajo y ocio. El proyecto combina estructura liviana de acero, carpinterías negras y pérgola filtrada para lograr un ambiente luminoso, cálido y contemporáneo.",
+          project1_h3: "Concepto",
+          project1_p2:
+            "La propuesta se organiza alrededor de tres ideas principales: transparencia y conexión, naturaleza contenida y ligereza estructural.",
+          project1_h4a: "Transparencia y conexión",
+          project1_p3:
+            "El volumen vidriado funciona como transición suave entre el interior y la terraza. El cerramiento de hierro negro y vidrio genera continuidad visual, realza la entrada de luz y permite que el paisaje urbano forme parte del espacio.",
+          project1_h4b: "Naturaleza contenida",
+          project1_p4:
+            "Planteros perimetrales con enredaderas sobre mallas metálicas crean un filtro verde que aporta privacidad y sombra sin bloquear la ventilación ni la luz natural.",
+          project1_h4c: "Ligereza estructural",
+          project1_p5:
+            "La pérgola metálica con listones de madera aporta calidez y ritmo visual, regulando el asoleamiento y generando identidad sin sobrecargar la estructura existente.",
+          project1_type: "Terraza + quincho",
+          project1_location: "—",
+          project1_area: "— m²",
+
+          // Proyecto 2
+          project2_eyebrow: "Café Boutique · Diseño interior &amp; identidad espacial",
+          project2_title: "Café Boutique",
+          project2_p1:
+            "Diseño integral de un café boutique que combina estética contemporánea, calidez material y eficiencia operativa. El objetivo fue crear un ambiente luminoso, ordenado y acogedor que enmarque la experiencia gastronómica y facilite el funcionamiento diario del local.",
+          project2_h3: "Concepto",
+          project2_p2:
+            "El interior se estructura a partir de una paleta que equilibra lo industrial y lo hogareño: madera natural, ladrillo visto y hierro negro definen un lenguaje continuo entre salón, barra y exterior.",
+          project2_p3:
+            "La distribución del mobiliario, la iluminación técnica y la barra gastronómica se diseñan para optimizar recorridos, tiempos de servicio y visuales desde el acceso, reforzando la identidad del lugar a través de la gráfica y el equipamiento.",
+          project2_type: "Café boutique",
+          project2_program: "Salón · Barra · Exterior",
+          project2_status: "Obra / Proyecto",
+
+          // Proyecto 3
+          project3_eyebrow: "Casa Contemporánea · Línea pura &amp; calidez material",
+          project3_title: "Casa Contemporánea",
+          project3_p1:
+            "Vivienda unifamiliar de líneas puras y volúmenes contundentes, donde grandes paños vidriados conviven con un interior cálido en madera. El proyecto busca equilibrar una imagen exterior sobria con una atmósfera interior amable y funcional.",
+          project3_h3: "Concepto",
+          project3_p2:
+            "La composición parte de volúmenes simples y proporciones claras que ordenan el conjunto y generan un perfil contemporáneo. Los ventanales enmarcan el paisaje y conectan los espacios sociales con el exterior, mientras que la combinación de hormigón, madera y vidrio construye una paleta que transmite solidez y calidez al mismo tiempo.",
+          project3_type: "Vivienda unifamiliar",
+          project3_area: "— m²",
+          project3_status: "Proyecto / Obra",
+
+          // Proyecto 4
+          project4_eyebrow: "Edificio Residencial · Naturaleza, hormigón &amp; terrazas vivas",
+          project4_title: "Edificio Residencial",
+          project4_p1:
+            "Edificio de vivienda colectiva que combina hormigón visto, balcones ajardinados y carpinterías transparentes. La propuesta genera un conjunto robusto pero amable, con fuerte presencia urbana e integración directa con la vegetación.",
+          project4_h3: "Concepto",
+          project4_p2:
+            "Los balcones verdes funcionan como extensión exterior de cada unidad, aportando sombra, privacidad y un microclima natural. El uso honesto del hormigón visto y las carpinterías negras define una identidad clara y durable, mientras que la vegetación suaviza su presencia sobre la calle.",
+          project4_p3:
+            "La modulación en bandas horizontales ordena el edificio, otorga ritmo visual y mejora la relación escala–peatón, generando un frente urbano activo y legible.",
+          project4_type: "Vivienda colectiva",
+          project4_location: "—",
+          project4_status: "Proyecto",
+
+          // Proyecto 5
+          project5_eyebrow: "Terraza Urbana · Quincho liviano &amp; espacio exterior integrado",
+          project5_title: "Terraza Urbana",
+          project5_p1:
+            "Transformación de una terraza en desuso en un espacio social luminoso, verde y contemporáneo. El proyecto incorpora un quincho vidriado, pérgola liviana y borde vegetal para crear un ámbito cálido, funcional y abierto a la ciudad.",
+          project5_h3: "Concepto",
+          project5_p2:
+            "El nuevo quincho funciona como núcleo del proyecto, articulando interior y exterior a través de carpinterías transparentes que amplifican la sensación de amplitud. La vegetación perimetral aporta privacidad, regula la luz y convierte la terraza en un pequeño oasis urbano.",
+          project5_type: "Terraza · Quincho",
+          project5_area: "— m²",
+          project5_status: "Proyecto / Obra",
+
+          // Proyecto 6
+          project6_eyebrow: "Casa de fin de semana · Vivienda unifamiliar + galería",
+          project6_title: "Casa de fin de semana",
+          project6_p1:
+            "Vivienda pensada para escapadas y reuniones familiares, organizada en una sola planta que se abre completamente hacia el jardín. El estar–comedor se prolonga en una galería semicubierta con parrillero, corazón social de la casa.",
+          project6_h3: "Concepto",
+          project6_p2:
+            "La casa se proyecta como un refugio relajado, donde la transición entre interior y exterior es fluida y cotidiana. Las circulaciones son mínimas y se priorizan las vistas al verde, el asoleamiento y el uso extendido de la galería como espacio de encuentro. Materiales durables y de bajo mantenimiento aseguran buen comportamiento en el tiempo.",
+          project6_li1:
+            "<strong>Ubicación:</strong> Alrededores de Rosario, Santa Fe",
+          project6_li2:
+            "<strong>Programa:</strong> Vivienda unifamiliar + galería y quincho",
+          project6_li3:
+            "<strong>Estado:</strong> Obra finalizada",
+          project6_type: "Vivienda unifamiliar",
+          project6_area: "— m²",
+          project6_bedrooms: "—",
+          project6_files_title: "Planos del proyecto",
+          project6_files_text:
+            "Más detalles constructivos y de fachada pueden verse en los siguientes documentos:",
+          project6_files_link1: "Ver cortes en PDF",
+          project6_files_link2: "Ver vistas en PDF",
+
+          // Dibujos
+          draw1_eyebrow: "Dibujo · Serie personal",
+          draw1_title: "Dibujo 01",
+          draw1_text:
+            "Boceto a lápiz realizado como ejercicio de observación y estudio de luz y sombra. Parte de una serie de dibujos personales que acompañan el proceso proyectual del estudio.",
+          draw1_technique: "Lápiz sobre papel",
+          draw1_format: "—",
+          draw1_year: "—",
+
+          draw2_eyebrow: "Dibujo · Serie personal",
+          draw2_title: "Dibujo 02",
+          draw2_text:
+            "Estudio de volumen y profundidad a través del claroscuro. La pieza explora cómo pequeñas variaciones en el trazo modifican la lectura espacial.",
+          draw2_technique: "Lápiz sobre papel",
+          draw2_format: "—",
+          draw2_year: "—",
+
+          draw3_eyebrow: "Dibujo · Serie personal",
+          draw3_title: "Dibujo 03",
+          draw3_text:
+            "Boceto centrado en la figura y la proporción, trabajado con líneas sueltas y superposiciones como recurso expresivo.",
+          draw3_technique: "Lápiz sobre papel",
+          draw3_format: "—",
+          draw3_year: "—",
+
+          draw4_eyebrow: "Dibujo · Serie personal",
+          draw4_title: "Dibujo 04",
+          draw4_text:
+            "Exploración de ritmo y movimiento a través de líneas sucesivas. El dibujo funciona como ejercicio de soltura y gesto.",
+          draw4_technique: "Lápiz sobre papel",
+          draw4_format: "—",
+          draw4_year: "—",
+
+          draw5_eyebrow: "Dibujo · Serie personal",
+          draw5_title: "Dibujo 05",
+          draw5_text:
+            "Pieza que cierra la serie como registro libre de ideas, trazos y atmósferas que luego se traducen en decisiones proyectuales.",
+          draw5_technique: "Lápiz sobre papel",
+          draw5_format: "—",
+          draw5_year: "—",
+
+          footer_rights: "© 2025 Luciano González Arquitecto.",
+          footer_dev: "Portafolio creado por Luciano Andrés González."
+        },
+
+        en: {
+          projects_page_title: "Projects – Luciano González Architect",
+          brand: "Luciano González • SECTOR8 architecture",
+
+          nav_home: "Home",
+          nav_about: "About Me",
+          nav_projects: "Projects",
+          nav_contact: "Contact",
+
+          projects_eyebrow: "Selected projects",
+          projects_title: "Homes, commercial spaces, and renovations designed for everyday living.",
+          projects_subtitle:
+            "A focused selection of recent work: houses, multi-family buildings, and commercial spaces. Each project reflects the studio’s approach: natural light, clear proportions, and durable materials.",
+
+          tile1_label: "Rooftop Terrace + Atelier",
+          tile1_meta: "Barbecue pavilion · Atelier · Terrace",
+          tile2_label: "Boutique Café",
+          tile2_meta: "Commercial interior",
+          tile3_label: "Contemporary House",
+          tile3_meta: "Single-family home",
+          tile4_label: "Residential Building",
+          tile4_meta: "Mid-rise housing",
+          tile5_label: "Urban Terrace",
+          tile5_meta: "Barbecue pavilion · Terrace",
+          tile6_label: "Weekend House",
+          tile6_meta: "Single-family home",
+
+          drawings_title: "Personal drawings & sketches",
+          drawings_subtitle:
+            "Illustrations made in free time, exploring light, shadow, and composition as part of the studio’s creative process.",
+
+          draw1_label: "Drawing 01",
+          draw1_meta: "Pencil on paper",
+          draw2_label: "Drawing 02",
+          draw2_meta: "Light and shadow",
+          draw3_label: "Drawing 03",
+          draw3_meta: "Figure study",
+          draw4_label: "Drawing 04",
+          draw4_meta: "Lines & strokes",
+          draw5_label: "Drawing 05",
+          draw5_meta: "Personal series",
+
+          // General labels
+          detail_label_type: "Type",
+          detail_label_location: "Location",
+          detail_label_area: "Area",
+          detail_label_program: "Program",
+          detail_label_status: "Status",
+          detail_label_bedrooms: "Bedrooms",
+          detail_label_technique: "Technique",
+          detail_label_format: "Format",
+          detail_label_year: "Year",
+
+          // Project 1
+          project1_eyebrow: "Rooftop Terrace + Atelier · Renovation and full design",
+          project1_title: "Rooftop Terrace + Atelier",
+          project1_p1:
+            "Complete transformation of an unused rooftop into a multifunctional space for gatherings, work, and leisure. The project combines a light steel structure, black frames, and a filtered pergola to create a bright, warm, and contemporary atmosphere.",
+          project1_h3: "Concept",
+          project1_p2:
+            "The proposal is organized around three main ideas: transparency and connection, contained nature, and structural lightness.",
+          project1_h4a: "Transparency and connection",
+          project1_p3:
+            "The glazed volume acts as a soft transition between interior and terrace. The black steel and glass enclosure creates visual continuity, enhances natural light, and brings the urban landscape into the space.",
+          project1_h4b: "Contained nature",
+          project1_p4:
+            "Planters with climbing plants on metal meshes create a green filter that provides privacy and shade without blocking ventilation or natural light.",
+          project1_h4c: "Structural lightness",
+          project1_p5:
+            "The metal pergola with wooden slats adds warmth and visual rhythm, regulating sunlight and giving identity without overloading the existing structure.",
+          project1_type: "Rooftop terrace + barbecue pavilion",
+          project1_location: "—",
+          project1_area: "— m²",
+
+          // Project 2
+          project2_eyebrow: "Boutique Café · Interior design &amp; spatial identity",
+          project2_title: "Boutique Café",
+          project2_p1:
+            "Comprehensive design of a boutique café that combines contemporary aesthetics, material warmth, and operational efficiency. The goal was to create a bright, orderly, and welcoming environment that frames the dining experience and supports daily operation.",
+          project2_h3: "Concept",
+          project2_p2:
+            "The interior is structured around a palette that balances industrial and home-like elements: natural wood, exposed brick, and black steel define a continuous language between dining room, bar, and exterior.",
+          project2_p3:
+            "Furniture layout, technical lighting, and the service bar are designed to optimize circulation, service times, and sightlines from the entrance, reinforcing the identity of the place through graphics and equipment.",
+          project2_type: "Boutique café",
+          project2_program: "Dining room · Bar · Outdoor area",
+          project2_status: "Under construction / Design",
+
+          // Project 3
+          project3_eyebrow: "Contemporary House · Clean lines &amp; material warmth",
+          project3_title: "Contemporary House",
+          project3_p1:
+            "Single-family house with pure lines and strong volumes, where large glazed panes coexist with a warm wooden interior. The project seeks to balance a sober exterior image with a friendly and functional interior atmosphere.",
+          project3_h3: "Concept",
+          project3_p2:
+            "The composition is based on simple volumes and clear proportions that organize the whole and create a contemporary profile. Large windows frame the landscape and connect social spaces with the exterior, while the mix of concrete, wood, and glass creates a palette that conveys solidity and warmth at the same time.",
+          project3_type: "Single-family home",
+          project3_area: "— m²",
+          project3_status: "Design / Construction",
+
+          // Project 4
+          project4_eyebrow: "Residential Building · Nature, concrete &amp; lived-in terraces",
+          project4_title: "Residential Building",
+          project4_p1:
+            "Multi-family building that combines exposed concrete, planted balconies, and transparent frames. The proposal creates an ensemble that is robust yet approachable, with a strong urban presence and direct integration with greenery.",
+          project4_h3: "Concept",
+          project4_p2:
+            "Green balconies act as outdoor extensions of each unit, providing shade, privacy, and a natural microclimate. The honest use of exposed concrete and black frames defines a clear, durable identity, while vegetation softens its presence on the street.",
+          project4_p3:
+            "The horizontal band modulation orders the building, gives visual rhythm, and improves the relationship between the building’s scale and the pedestrian, creating an active and legible street front.",
+          project4_type: "Multi-family housing",
+          project4_location: "—",
+          project4_status: "Design",
+
+          // Project 5
+          project5_eyebrow: "Urban Terrace · Light barbecue pavilion &amp; integrated outdoor space",
+          project5_title: "Urban Terrace",
+          project5_p1:
+            "Transformation of an unused terrace into a bright, green, and contemporary social space. The project incorporates a glazed barbecue pavilion, light pergola, and planted edge to create a warm, functional area that opens to the city.",
+          project5_h3: "Concept",
+          project5_p2:
+            "The new pavilion acts as the core of the project, connecting interior and exterior through transparent frames that amplify the sense of openness. The perimeter vegetation adds privacy, filters light, and turns the terrace into a small urban oasis.",
+          project5_type: "Terrace · Barbecue pavilion",
+          project5_area: "— m²",
+          project5_status: "Design / Construction",
+
+          // Project 6
+          project6_eyebrow: "Weekend House · Single-family home + porch",
+          project6_title: "Weekend House",
+          project6_p1:
+            "House designed for weekend getaways and family gatherings, organized on a single level that opens fully to the garden. The living–dining area extends into a semi-covered porch with barbecue, the social heart of the home.",
+          project6_h3: "Concept",
+          project6_p2:
+            "The house is conceived as a relaxed refuge, where the transition between indoors and outdoors is fluid and everyday. Circulation is minimized, and priority is given to garden views, sunlight, and the extended use of the porch as a gathering space. Durable, low-maintenance materials ensure good performance over time.",
+          project6_li1:
+            "<strong>Location:</strong> Outskirts of Rosario, Santa Fe",
+          project6_li2:
+            "<strong>Program:</strong> Single-family home + porch and barbecue pavilion",
+          project6_li3:
+            "<strong>Status:</strong> Completed",
+          project6_type: "Single-family home",
+          project6_area: "— m²",
+          project6_bedrooms: "—",
+          project6_files_title: "Project drawings",
+          project6_files_text:
+            "Additional construction and façade details can be found in the following documents:",
+          project6_files_link1: "View sections (PDF)",
+          project6_files_link2: "View elevations (PDF)",
+
+          // Drawings
+          draw1_eyebrow: "Drawing · Personal series",
+          draw1_title: "Drawing 01",
+          draw1_text:
+            "Pencil sketch made as an exercise in observation and the study of light and shadow. Part of a personal drawing series that accompanies the studio’s design process.",
+          draw1_technique: "Pencil on paper",
+          draw1_format: "—",
+          draw1_year: "—",
+
+          draw2_eyebrow: "Drawing · Personal series",
+          draw2_title: "Drawing 02",
+          draw2_text:
+            "Study of volume and depth through chiaroscuro. The piece explores how small variations in line work change spatial perception.",
+          draw2_technique: "Pencil on paper",
+          draw2_format: "—",
+          draw2_year: "—",
+
+          draw3_eyebrow: "Drawing · Personal series",
+          draw3_title: "Drawing 03",
+          draw3_text:
+            "Sketch focused on figure and proportion, worked with loose lines and overlays as an expressive resource.",
+          draw3_technique: "Pencil on paper",
+          draw3_format: "—",
+          draw3_year: "—",
+
+          draw4_eyebrow: "Drawing · Personal series",
+          draw4_title: "Drawing 04",
+          draw4_text:
+            "Exploration of rhythm and movement through successive lines. The drawing works as a looseness and gesture exercise.",
+          draw4_technique: "Pencil on paper",
+          draw4_format: "—",
+          draw4_year: "—",
+
+          draw5_eyebrow: "Drawing · Personal series",
+          draw5_title: "Drawing 05",
+          draw5_text:
+            "Piece that closes the series as a free record of ideas, strokes, and atmospheres that later translate into design decisions.",
+          draw5_technique: "Pencil on paper",
+          draw5_format: "—",
+          draw5_year: "—",
+
+          footer_rights: "© 2025 Luciano González Architect.",
+          footer_dev: "Portfolio created by Luciano Andrés González."
+        }
+      };
+
+      function detectLanguage() {
+        const lang = (navigator.language || navigator.userLanguage || "es")
+          .slice(0, 2)
+          .toLowerCase();
+        return ["es", "en"].includes(lang) ? lang : "es";
+      }
+
+      function applyTranslations(lang) {
+        const dict = translations[lang] || translations.es;
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          const value = dict[key];
+          if (value !== undefined) {
+            el.innerHTML = value;
+          }
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        // 1) Idioma
+        const lang = detectLanguage();
+        applyTranslations(lang);
+
+        // 2) scroll reveal
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.18 }
+        );
+        document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+        // 3) overlay
+        const overlay = document.getElementById("projectOverlay");
+        const overlayTiles = document.querySelectorAll(".project-tile[data-target]");
+        const cards = document.querySelectorAll(".project-detail__card");
+        let activeTile = null;
+
+        function openFromTile(tile) {
+          const targetId = tile.dataset.target;
+          if (!targetId) return;
+
+          cards.forEach((c) => c.classList.remove("is-active"));
+          const targetCard = document.querySelector(targetId);
+          if (!targetCard) return;
+          targetCard.classList.add("is-active");
+
+          if (activeTile) activeTile.classList.remove("project-tile--active");
+          activeTile = tile;
+          activeTile.classList.add("project-tile--active");
+
+          overlay.classList.add("is-open");
+          overlay.setAttribute("aria-hidden", "false");
+        }
+
+        function closeOverlay() {
+          overlay.classList.remove("is-open");
+          overlay.setAttribute("aria-hidden", "true");
+          if (activeTile) {
+            activeTile.classList.remove("project-tile--active");
+            activeTile = null;
+          }
+        }
+
+        overlayTiles.forEach((tile) => {
+          tile.addEventListener("click", () => {
+            if (overlay.classList.contains("is-open") && activeTile === tile) {
+              closeOverlay();
+            } else {
+              openFromTile(tile);
+            }
+          });
+        });
+
+        document.querySelectorAll("[data-close-overlay]").forEach((el) => {
+          el.addEventListener("click", closeOverlay);
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") closeOverlay();
+        });
+
+        // 4) GALERÍAS (carrusel de imágenes)
+        document.querySelectorAll("[data-gallery]").forEach((gallery) => {
+          const items = gallery.querySelectorAll("[data-gallery-item]");
+          if (!items.length) return;
+
+          let index = 0;
+
+          function show(i) {
+            items.forEach((img, idx) => {
+              img.classList.toggle("is-active", idx === i);
+            });
+          }
+
+          const prevBtn = gallery.querySelector("[data-gallery-prev]");
+          const nextBtn = gallery.querySelector("[data-gallery-next]");
+
+          prevBtn?.addEventListener("click", (e) => {
+            e.stopPropagation();
+            index = (index - 1 + items.length) % items.length;
+            show(index);
+          });
+
+          nextBtn?.addEventListener("click", (e) => {
+            e.stopPropagation();
+            index = (index + 1) % items.length;
+            show(index);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

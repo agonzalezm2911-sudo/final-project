@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title data-i18n="page_title">Luciano González – Arquitecto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="img/logosearch.jpg" />
+</head>
+<body class="page">
+
+  <!-- HERO CON VIDEO -->
+  <header class="hero">
+    <video class="hero__video" src="video/background.mp4" autoplay muted loop playsinline></video>
+    <div class="hero__overlay"></div>
+
+    <!-- NAV -->
+    <nav class="hero-nav">
+  <div class="container hero-nav__inner">
+    <div class="brand" data-i18n="brand">
+      Luciano González • SECTOR8 arquitectura
+    </div>
+
+    <!-- BOTÓN HAMBURGER PARA MOBILE -->
+    <button class="hero-nav__toggle" aria-expanded="false" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="hero-nav__links">
+      <li><a href="#projects" data-i18n="nav_home">Home</a></li>
+      <li><a href="aboutme/about.html" data-i18n="nav_about">About Me</a></li>
+      <li><a href="projects/projects.html" data-i18n="nav_projects">Projects</a></li>
+      <li><a href="contact/contact.html" data-i18n="nav_contact">Contact</a></li>
+      <li><a href="reflection/reflection.html" data-i18n="nav_reflection">Reflection</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+
+    <div class="hero__content container">
+      <p class="hero__eyebrow" data-i18n="hero_eyebrow">
+        Arquitectura residencial &amp; propiedad horizontal
+      </p>
+
+      <h1 class="hero__title" data-i18n="hero_title">
+        Viviendas, locales y reformas<br>
+        pensadas para usarse todos los días.
+      </h1>
+
+      <p class="hero__lede" data-i18n="hero_lede">
+        Proyectos claros, luminosos y funcionales, con dirección de obra cercana
+        desde el anteproyecto hasta la entrega final.
+      </p>
+
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__number">+25</span>
+          <span class="stat__label" data-i18n="stat_experience_label">años de experiencia</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">+150</span>
+          <span class="stat__label" data-i18n="stat_projects_label">proyectos</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-i18n="stat_city_number">Rosario</span>
+          <span class="stat__label" data-i18n="stat_city_label">proyectos en otras ciudades a convenir</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- OLA -->
+  <div class="wave-separator">
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+      <path
+        d="M0,64L48,69.3C96,75,192,85,288,96C384,107,480,117,576,117.3C672,117,768,107,864,90.7C960,75,1056,53,1152,53.3C1248,53,1344,75,1392,85.3L1440,96L1440,120L0,120Z"
+      />
+    </svg>
+  </div>
+
+  <!-- GALERÍA SCROLL (tipo Nicolai) -->
+  <main id="projects" class="gallery">
+    <div class="gallery__inner container">
+
+      <!-- COLUMNA IZQUIERDA -->
+<div class="gallery__content">
+
+  <section class="gallery-item" data-id="boerr" data-color="#1A1A1A">
+    <p class="gallery-item__tag" data-i18n="project1_tag">Proyecto 01</p>
+    <h2 class="gallery-item__title" data-i18n="project1_title">Terraza + Quincho Atelier</h2>
+    <p class="gallery-item__text" data-i18n="project1_text">
+      Espacio semicubierto para encuentros familiares, con estructura liviana,
+      luz natural filtrada y conexión directa con el jardín.
+    </p>
+
+    <!-- Imagen interna (se verá en mobile) -->
+    <figure class="gallery-item__figure">
+      <img
+        src="projects/img/terraza.jpg"
+        alt="Terraza + Quincho Atelier"
+        class="gallery-item__img">
+    </figure>
+  </section>
+
+  <section class="gallery-item" data-id="cafe" data-color="#353535">
+    <p class="gallery-item__tag" data-i18n="project2_tag">Proyecto 02</p>
+    <h2 class="gallery-item__title" data-i18n="project2_title">Café Boutique</h2>
+    <p class="gallery-item__text" data-i18n="project2_text">
+      Interior cálido y contemporáneo para un café de especialidad:
+      madera, textura y luz rasante sobre una barra protagonista.
+    </p>
+
+    <figure class="gallery-item__figure">
+      <img
+        src="projects/img/cafeteria.jpg"
+        alt="Café Boutique"
+        class="gallery-item__img">
+    </figure>
+  </section>
+
+  <section class="gallery-item" data-id="casa1" data-color="#B8B6B0">
+    <p class="gallery-item__tag" data-i18n="project3_tag">Proyecto 03</p>
+    <h2 class="gallery-item__title" data-i18n="project3_title">Casa Contemporánea</h2>
+    <p class="gallery-item__text" data-i18n="project3_text">
+      Vivienda unifamiliar de líneas puras, hormigón visto y carpinterías
+      amplias que integran interior y exterior.
+    </p>
+
+    <figure class="gallery-item__figure">
+      <img
+        src="projects/img/casa.jpg"
+        alt="Casa Contemporánea"
+        class="gallery-item__img">
+    </figure>
+  </section>
+
+  <section class="gallery-item" data-id="edificio1" data-color="#6E7F58">
+    <p class="gallery-item__tag" data-i18n="project4_tag">Proyecto 04</p>
+    <h2 class="gallery-item__title" data-i18n="project4_title">Edificio en esquina</h2>
+    <p class="gallery-item__text" data-i18n="project4_text">
+      Propiedad horizontal con frentes despejados, balcones profundos
+      y plantas funcionales diseñadas para la vida cotidiana.
+    </p>
+
+    <figure class="gallery-item__figure">
+      <img
+        src="projects/img/edificio.jpg"
+        alt="Edificio en esquina"
+        class="gallery-item__img">
+    </figure>
+  </section>
+
+  <section class="gallery-item" data-id="edificio2" data-color="#A7643B">
+    <p class="gallery-item__tag" data-i18n="project5_tag">Proyecto 05</p>
+    <h2 class="gallery-item__title" data-i18n="project5_title">Vivienda en altura</h2>
+    <p class="gallery-item__text" data-i18n="project5_text">
+      Unidades luminosas con proporciones claras, materiales durables
+      y detalles cuidados en accesos y espacios comunes.
+    </p>
+
+    <figure class="gallery-item__figure">
+      <img
+        src="projects/img/terrazaurbana.jpg"
+        alt="Vivienda en altura"
+        class="gallery-item__img">
+    </figure>
+  </section>
+
+</div>
+
+
+      <!-- COLUMNA DERECHA -->
+      <div class="gallery__media">
+        <div class="gallery__photo-frame">
+          <img src="projects/img/terraza.jpg" alt="Terraza + Quincho Atelier" class="gallery__photo" data-id="boerr">
+          <img src="projects/img/cafeteria.jpg" alt="Café Boutique" class="gallery__photo" data-id="cafe">
+          <img src="projects/img/casa.jpg" alt="Casa contemporánea" class="gallery__photo" data-id="casa1">
+          <img src="projects/img/edificio.jpg" alt="Edificio en esquina" class="gallery__photo" data-id="edificio1">
+          <img src="projects/img/terrazaurbana.jpg" alt="Terraza Urbana" class="gallery__photo" data-id="edificio2">
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span data-i18n="footer_rights">© 2025 Luciano González Arquitecto.</span>
+      <span data-i18n="footer_dev">Portafolio desarrollado por Luciano Andrés González.</span>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.0/ScrollTrigger.min.js"></script>
+
+  <!-- SCRIPT PROPIO -->
+  <script src="js/script.js"></script>
+</body>
+</html>

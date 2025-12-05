@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title data-i18n="contact_page_title">Contacto – Luciano González Arquitecto</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="../img/logosearch.jpg" />
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <div class="brand" data-i18n="brand">Luciano González • SECTOR8 arquitectura</div>
+        <nav class="nav">
+          <a href="../index.html" class="nav__link" data-i18n="nav_home">Home</a>
+          <a href="../aboutme/about.html" class="nav__link" data-i18n="nav_about">About Me</a>
+          <a href="../projects/projects.html" class="nav__link" data-i18n="nav_projects">Projects</a>
+          <a href="contact.html" class="nav__link nav__link--active" data-i18n="nav_contact">Contact</a>
+                    <a href="../reflection/reflection.html" class="nav__link" data-i18n="nav_reflection">Reflection</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero hero--contact contact">
+        <p class="hero__eyebrow" data-i18n="contact_eyebrow">Contacto</p>
+        <h1 class="hero__title" data-i18n="contact_title">¿Tenés un proyecto en mente?</h1>
+        <p class="hero__subtitle" data-i18n="contact_subtitle">
+          Compartí algunos detalles sobre tu idea y recibirás una respuesta con
+          tiempos estimados, honorarios y próximos pasos.
+        </p>
+
+        <div class="contact-grid">
+          <!-- FORMULARIO -->
+          <form class="contact-form reveal" style="--delay: 0s;">
+            <div class="field">
+              <label for="name" data-i18n="contact_label_name">Nombre completo</label>
+              <input
+                id="name"
+                type="text"
+                placeholder="Nombre y apellido"
+                required
+                data-i18n-placeholder="contact_placeholder_name"
+              />
+            </div>
+
+            <div class="field">
+              <label for="email" data-i18n="contact_label_email">Email</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="tu@email.com"
+                required
+                data-i18n-placeholder="contact_placeholder_email"
+              />
+            </div>
+
+            <div class="field">
+              <label for="type" data-i18n="contact_label_type">Tipo de proyecto</label>
+              <input
+                id="type"
+                type="text"
+                placeholder="Casa, PH, reforma, local comercial…"
+                data-i18n-placeholder="contact_placeholder_type"
+              />
+            </div>
+
+            <div class="field">
+              <label for="message" data-i18n="contact_label_message">Mensaje</label>
+              <textarea
+                id="message"
+                placeholder="Contanos brevemente tu idea, ubicación y plazos."
+                data-i18n-placeholder="contact_placeholder_message"
+              ></textarea>
+            </div>
+
+            <button class="btn-primary" type="submit" data-i18n="contact_button">
+              Enviar consulta
+            </button>
+          </form>
+
+          <!-- TARJETA DE INFORMACIÓN -->
+          <aside class="contact-card reveal" style="--delay: 0.12s;">
+            <h2 class="contact-card__title" data-i18n="contact_card_title">
+              Estudio Luciano González Arquitecto
+            </h2>
+            <p data-i18n="contact_card_text">
+              El estudio se especializa en vivienda unifamiliar y propiedad
+              horizontal, con seguimiento cercano desde el anteproyecto
+              hasta la dirección de obra.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <div class="contact-label" data-i18n="contact_label_email2">Email</div>
+                <div class="contact-value">
+                  <a href="mailto:info@lucianogonzalez.com">info@lucianogonzalez.com</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-label" data-i18n="contact_label_location">Ubicación</div>
+                <div class="contact-value" data-i18n="contact_value_location">
+                  Rosario, Argentina · Proyectos en otras ciudades a convenir
+                </div>
+              </li>
+              <li>
+                <div class="contact-label" data-i18n="contact_label_social">Redes</div>
+                <div class="contact-value" data-i18n="contact_value_social">
+                  Instagram · Behance · LinkedIn
+                </div>
+              </li>
+            </ul>
+
+            <!-- MAPA INTERACTIVO -->
+            <div class="map-card map-flip">
+              <div class="map-flip__inner">
+                <!-- FRENTE: FOTO -->
+                <div class="map-flip__face map-flip__face--front">
+                  <img
+                    src="img/estudio.jpg"
+                    alt="Vista del estudio Luciano González Arquitecto"
+                    class="map-photo"
+                  />
+                </div>
+
+                <!-- DORSO: MAPA -->
+                <div class="map-flip__face map-flip__face--back">
+                  <iframe
+                    class="map-iframe"
+                    src="https://www.google.com/maps?q=Guemes+2625,+S2000JBI+Rosario,+Santa+Fe,+Argentina&output=embed"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span data-i18n="footer_rights">© 2025 Luciano González Arquitecto.</span>
+        <span data-i18n="footer_dev">Portafolio creado por Luciano Andrés González.</span>
+      </div>
+    </footer>
+
+    <!-- i18n + Animación scroll reveal -->
+    <script>
+      const translations = {
+        es: {
+          contact_page_title: "Contacto – Luciano González Arquitecto",
+          brand: "Luciano González • SECTOR8 arquitectura",
+
+          nav_home: "Home",
+          nav_about: "Sobre mí",
+          nav_projects: "Proyectos",
+          nav_contact: "Contacto",
+
+          contact_eyebrow: "Contacto",
+          contact_title: "¿Tenés un proyecto en mente?",
+          contact_subtitle:
+            "Compartí algunos detalles sobre tu idea y recibirás una respuesta con tiempos estimados, honorarios y próximos pasos.",
+
+          contact_label_name: "Nombre completo",
+          contact_label_email: "Email",
+          contact_label_type: "Tipo de proyecto",
+          contact_label_message: "Mensaje",
+
+          contact_placeholder_name: "Nombre y apellido",
+          contact_placeholder_email: "tu@email.com",
+          contact_placeholder_type: "Casa, PH, reforma, local comercial…",
+          contact_placeholder_message:
+            "Contanos brevemente tu idea, ubicación y plazos.",
+
+          contact_button: "Enviar consulta",
+
+          contact_card_title: "Estudio Luciano González Arquitecto",
+          contact_card_text:
+            "El estudio se especializa en vivienda unifamiliar y propiedad horizontal, con seguimiento cercano desde el anteproyecto hasta la dirección de obra.",
+
+          contact_label_email2: "Email",
+          contact_label_location: "Ubicación",
+          contact_label_social: "Redes",
+          contact_value_location:
+            "Rosario, Argentina · Proyectos en otras ciudades a convenir",
+          contact_value_social: "Instagram · Behance · LinkedIn",
+
+          footer_rights: "© 2025 Luciano González Arquitecto.",
+          footer_dev: "Portafolio creado por Luciano Andrés González."
+        },
+
+        en: {
+          contact_page_title: "Contact – Luciano González Architect",
+          brand: "Luciano González • SECTOR8 architecture",
+
+          nav_home: "Home",
+          nav_about: "About Me",
+          nav_projects: "Projects",
+          nav_contact: "Contact",
+
+          contact_eyebrow: "Contact",
+          contact_title: "Do you have a project in mind?",
+          contact_subtitle:
+            "Share a few details about your idea and you'll receive a reply with estimated timeline, fees, and next steps.",
+
+          contact_label_name: "Full name",
+          contact_label_email: "Email",
+          contact_label_type: "Project type",
+          contact_label_message: "Message",
+
+          contact_placeholder_name: "First and last name",
+          contact_placeholder_email: "your@email.com",
+          contact_placeholder_type: "House, multi-family, renovation, retail space…",
+          contact_placeholder_message:
+            "Briefly describe your idea, location, and timeline.",
+
+          contact_button: "Send inquiry",
+
+          contact_card_title: "Luciano González Architecture Studio",
+          contact_card_text:
+            "The studio specializes in single-family homes and multi-family housing, with close involvement from concept design through construction.",
+
+          contact_label_email2: "Email",
+          contact_label_location: "Location",
+          contact_label_social: "Social",
+          contact_value_location:
+            "Rosario, Argentina · Projects in other cities upon request",
+          contact_value_social: "Instagram · Behance · LinkedIn",
+
+          footer_rights: "© 2025 Luciano González Architect.",
+          footer_dev: "Portfolio created by Luciano Andrés González."
+        }
+      };
+
+      function detectLanguage() {
+        const lang = (navigator.language || navigator.userLanguage || "es")
+          .slice(0, 2)
+          .toLowerCase();
+        return ["es", "en"].includes(lang) ? lang : "es";
+      }
+
+      function applyTranslations(lang) {
+        const dict = translations[lang] || translations.es;
+
+        // Textos normales (innerHTML)
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          const value = dict[key];
+          if (value) el.innerHTML = value;
+        });
+
+        // Placeholders
+        document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+          const key = el.getAttribute("data-i18n-placeholder");
+          const value = dict[key];
+          if (value) el.setAttribute("placeholder", value);
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        // 1) Aplicar idioma
+        const lang = detectLanguage();
+        applyTranslations(lang);
+
+        // 2) Animación scroll reveal (tu código tal cual)
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.18 }
+        );
+
+        document
+          .querySelectorAll(".reveal")
+          .forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>

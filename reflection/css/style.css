@@ -1,0 +1,220 @@
+/* ====== BASE ====== */
+:root {
+  --reflection-bg: #f5f5f5;
+  --reflection-text: #222;
+  --reflection-muted: #777;
+  --reflection-accent: #111;
+  --reflection-radius: 18px;
+  --reflection-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+body.reflection-page {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+  background: var(--reflection-bg);
+  color: var(--reflection-text);
+  line-height: 1.7;
+}
+
+.reflection-container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ====== HEADER ====== */
+
+.reflection-header {
+  padding: 3.5rem 0 2.5rem;
+  background: #111;
+  color: #f5f5f5;
+}
+
+.reflection-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  opacity: 0.8;
+  margin-bottom: 0.7rem;
+}
+
+.reflection-title {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  margin: 0 0 0.4rem;
+}
+
+.reflection-meta {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* ====== MAIN LAYOUT ====== */
+
+.reflection-main {
+  padding: 3rem 0 3.5rem;
+}
+
+.reflection-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.5fr) minmax(0, 1.5fr); /* más espacio para texto */
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.reflection-text p + p {
+  margin-top: 1.2rem;
+}
+
+.reflection-text strong {
+  font-weight: 600;
+}
+
+/* ====== MEDIA / SCREENSHOTS ====== */
+
+.reflection-media-grid {
+  display: grid;
+  gap: 1.4rem;
+  justify-items: center; /* centra las tarjetas */
+}
+
+.reflection-figure {
+  background: #fff;
+  border-radius: var(--reflection-radius);
+  box-shadow: var(--reflection-shadow);
+  overflow: hidden;
+  max-width: 320px; /* tamaño tipo “teléfono” */
+  width: 100%;
+}
+
+.reflection-figure img {
+  width: 100%;
+  display: block;
+  max-height: 360px; /* 👈 más corto visualmente y consistente */
+  object-fit: cover;
+}
+
+.reflection-figure figcaption {
+  padding: 0.7rem 0.9rem 0.9rem;
+  font-size: 0.85rem;
+  color: var(--reflection-muted);
+}
+
+/* ====== FOOTER ====== */
+
+.reflection-footer {
+  padding: 1.8rem 0 2rem;
+  background: #111;
+  color: #f5f5f5;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* ====== RESPONSIVE ====== */
+
+@media (max-width: 900px) {
+  .reflection-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .reflection-media {
+    order: -1; /* screenshots arriba si querés */
+  }
+}
+
+@media (max-width: 600px) {
+  .reflection-header {
+    padding: 2.5rem 0 2rem;
+  }
+
+  .reflection-main {
+    padding: 2.2rem 0 2.8rem;
+  }
+}
+
+/* =========================
+   HEADER / NAV
+========================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(12px);
+  background: rgba(245, 245, 245, 0.95);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.site-header__inner {
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 0.8rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--text-main);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.nav__link {
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: var(--text-muted);
+  position: relative;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.nav__link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width var(--transition-med);
+}
+
+.nav__link--active,
+.nav__link:hover {
+  color: var(--accent);
+}
+
+.nav__link:hover::after,
+.nav__link--active::after {
+  width: 100%;
+}
+
+/* Variante del header para la página de Reflection */
+.site-header--reflection {
+  background: #111;                    /* mismo negro del hero */
+  border-bottom: 1px solid #222;
+  color: #f5f5f5;
+}
+
+.site-header--reflection .brand {
+  color: #f5f5f5;
+}
+
+.site-header--reflection .nav__link {
+  color: #b5b5b5;
+}
+
+.site-header--reflection .nav__link--active,
+.site-header--reflection .nav__link:hover {
+  color: #ffffff;
+}
